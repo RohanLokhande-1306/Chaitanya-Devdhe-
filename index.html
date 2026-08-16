@@ -26,7 +26,23 @@
   --shadow: 0 20px 60px rgba(0,0,0,0.5);
   --ease: cubic-bezier(.16,.84,.44,1);
 }
+/* Clickable social icons */
+.social-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  cursor: pointer;
+}
 
+.social-icon-link .icon {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.social-icon-link:hover .icon {
+  transform: scale(1.15);
+  opacity: 0.8;
+}
 /* =========================
    VIDEOS SECTION
 ========================= */
@@ -577,12 +593,12 @@ footer{padding:70px 0 34px; border-top:1px solid var(--hairline); background:var
 <!-- SWAR RAIL -->
 <nav class="swar-rail" aria-label="Section shortcuts">
   <div class="wrap">
-    <a href="#about"><small>सा</small>About</a>
-    <a href="#journey"><small>रे</small>Journey</a>
-    <a href="#press"><small>ग</small>Press</a>
-    <a href="#music"><small>म</small>Music</a>
-    <a href="#gallery"><small>प</small>Gallery</a>
-    <a href="#contact"><small>नि</small>Contact</a>
+    <a href="#about"><small>रा</small>About</a>
+    <a href="#journey"><small>म</small>Journey</a>
+    <a href="#press"><small>कृ</small>Press</a>
+    <a href="#music"><small>ष्ण</small>Music</a>
+    <a href="#gallery"><small>ह</small>Gallery</a>
+    <a href="#contact"><small>री</small>Contact</a>
   </div>
 </nav>
 
@@ -704,26 +720,96 @@ footer{padding:70px 0 34px; border-top:1px solid var(--hairline); background:var
 <!-- STATS BAND -->
 <section class="stats-band">
   <div class="wrap stats-grid">
+
+    <!-- Instagram -->
     <div class="stat-block reveal">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
-      <div class="num"><span class="counter" data-target="327" data-suffix="K+">0</span></div>
+      <a
+        href="https://www.instagram.com/chaitanya_devadhe_offical/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="social-icon-link"
+        aria-label="Open Instagram"
+      >
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.2" cy="6.8" r="1"/>
+        </svg>
+      </a>
+
+      <div class="num">
+        <span class="counter" data-target="327" data-suffix="K+">0</span>
+      </div>
       <div class="label">Instagram Followers</div>
     </div>
+
+
+    <!-- Facebook -->
     <div class="stat-block reveal">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><path d="M15 8h2V4h-2a4 4 0 00-4 4v2H9v4h2v6h4v-6h2.5l.5-4H15V8z"/></svg>
-      <div class="num"><span class="counter" data-target="900" data-suffix="K+">0</span></div>
+      <a
+        href="https://www.facebook.com/chaitanya.devadhe.7/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="social-icon-link"
+        aria-label="Open Facebook"
+      >
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6">
+          <path d="M15 8h2V4h-2a4 4 0 00-4 4v2H9v4h2v6h4v-6h2.5l.5-4H15V8z"/>
+        </svg>
+      </a>
+
+      <div class="num">
+        <span class="counter" data-target="900" data-suffix="K+">0</span>
+      </div>
       <div class="label">Facebook Followers</div>
     </div>
+
+
+    <!-- Spotify -->
+<div class="stat-block reveal">
+  <a
+    href="https://open.spotify.com/artist/0Qh9te22zf54b3ekEQSZcv"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="social-icon-link"
+    aria-label="Open Spotify"
+  >
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M7 10.5c3.5-1 6.5-.5 10 1"/>
+      <path d="M7.5 13c3-.7 5.5-.3 8.5.8"/>
+      <path d="M8.5 15.5c2.2-.5 4.2-.2 6.5.5"/>
+    </svg>
+  </a>
+
+  <div class="num">
+    <span class="counter" data-target="126" data-suffix="K+">0</span>
+  </div>
+
+  <div class="label">Spotify Monthly Listeners</div>
+</div>
+
+
+    <!-- Indian Idol -->
     <div class="stat-block reveal">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M8 15s1.5-1 4-1 4 1 4 1M9 9.5c1-.6 2-.6 3 0M12 9.5c1-.6 2-.6 3 0"/></svg>
-      <div class="num"><span class="counter" data-target="126" data-suffix="K+">0</span></div>
-      <div class="label">Spotify Monthly Listeners</div>
-    </div>
-    <div class="stat-block reveal">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><path d="M12 2v20M4 12h16"/><circle cx="12" cy="12" r="9"/></svg>
-      <div class="num"><span class="counter" data-target="4" data-suffix="th">0</span></div>
+      <a
+        href="#"
+        class="social-icon-link"
+        aria-label="Open Indian Idol"
+      >
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6">
+          <path d="M12 2v20"/>
+          <path d="M4 12h16"/>
+          <circle cx="12" cy="12" r="9"/>
+        </svg>
+      </a>
+
+      <div class="num">
+        <span class="counter" data-target="4" data-suffix="th">0</span>
+      </div>
       <div class="label">Indian Idol S15 Finish</div>
     </div>
+
   </div>
 </section>
 
@@ -751,7 +837,7 @@ footer{padding:70px 0 34px; border-top:1px solid var(--hairline); background:var
         <div class="pname">Apple Music</div>
         <div class="psub">Add to your library</div>
       </a>
-      <a class="platform reveal" href="https://www.jiosaavn.com/search/song/Chaitanya%20Devadhe" target="_blank" rel="noopener">
+      <a class="platform reveal" href="https://www.saavn.com/s/artist/chaitanya-devadhe-albums/teVo7KHiBvc_" target="_blank" rel="noopener">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.5"><path d="M4 12a8 8 0 0116 0M7 12a5 5 0 0110 0M12 9v10"/></svg>
         <div class="pname">JioSaavn</div>
         <div class="psub">Hindi &amp; Marathi hits</div>
@@ -876,6 +962,46 @@ footer{padding:70px 0 34px; border-top:1px solid var(--hairline); background:var
       </article>
 
 
+      <!-- VIDEO 5 -->
+      <article class="video-card reveal">
+
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/wmwHpV9FNAM?si=gLbKG5ce7YP9jJfO"
+            title="Gondhal Maulicha गोंधळ माऊलीचा | Official Song | Chaitanya Devadhe"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <div class="video-info">
+          <h3>Gondhal Maulicha गोंधळ माऊलीचा | Official Song | Chaitanya Devadhe</h3>
+          <p>Gondhal Maulicha is an official song by Chaitanya Devadhe.</p>
+        </div>
+
+      </article>
+
+
+      <!-- VIDEO 6 -->
+      <article class="video-card reveal">
+
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/W-dWwaOikjU?si=QCbO8v7IAcmcVVc"
+            title="Pora Badnam | पोरं बदनाम | Official Video | Chaitanya Devadhe"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <div class="video-info">
+          <h3>Pora Badnam | पोरं बदनाम | Official Song | Chaitanya Devadhe</h3>
+          <p>Pora Badnam is an official Song by Chaitanya Devadhe.</p>
+        </div>
+
+      </article>
     </div>
 
   </div>
@@ -997,10 +1123,10 @@ footer{padding:70px 0 34px; border-top:1px solid var(--hairline); background:var
         </div>
       </div>
       <div class="social-row">
-        <a href="#" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
-        <a href="#" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><path d="M15 8h2V4h-2a4 4 0 00-4 4v2H9v4h2v6h4v-6h2.5l.5-4H15V8z"/></svg></a>
+        <a href="https://www.instagram.com/chaitanya_devadhe_offical?igsh=b3pkeG9mNHZzandk&igsi=b3pkeG9mNHZzandk" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
+        <a href="https://www.facebook.com/chaitanya.devadhe.7" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><path d="M15 8h2V4h-2a4 4 0 00-4 4v2H9v4h2v6h4v-6h2.5l.5-4H15V8z"/></svg></a>
         <a href="https://www.youtube.com/hashtag/chaitanyadevadhe" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10.5 9.5l5 2.5-5 2.5v-5z" fill="#c9a24b" stroke="none"/></svg></a>
-        <a href="#" aria-label="Spotify" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M7 10c3-1 7-1 10 1M7.5 13c2.5-.8 5.5-.6 8 .8M8 16c2-.6 4.5-.4 6.5.8"/></svg></a>
+        <a href="https://open.spotify.com/artist/0Qh9te22zf54b3ekEQSZcv" aria-label="Spotify" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M7 10c3-1 7-1 10 1M7.5 13c2.5-.8 5.5-.6 8 .8M8 16c2-.6 4.5-.4 6.5.8"/></svg></a>
       </div>
     </div>
 
@@ -1074,8 +1200,8 @@ footer{padding:70px 0 34px; border-top:1px solid var(--hairline); background:var
       </div>
       <div class="footer-col">
         <h5>Follow</h5>
-        <a href="#">Instagram · 327K+</a>
-        <a href="#">Facebook · 900K+</a>
+        <a href="https://www.instagram.com/chaitanya_devadhe_offical?igsh=b3pkeG9mNHZzandk&igsi=b3pkeG9mNHZzandk">Instagram · 327K+</a>
+        <a href="https://www.facebook.com/chaitanya.devadhe.7">Facebook · 900K+</a>
         <a href="https://www.youtube.com/hashtag/chaitanyadevadhe">YouTube</a>
       </div>
     </div>
