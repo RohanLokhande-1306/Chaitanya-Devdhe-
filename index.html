@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swar Chaitanya — Chaitanya Devdhe | Singer</title>
+<meta name="description" content="Official portfolio of Chaitanya Devdhe (Swar Chaitanya) — Indian Idol Season 15 finalist, playback and devotional singer from Alandi.">
+<link rel="icon" type="image/png" href="assets/images/logo-nav.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0a0908;
+  --ink-2:#131009;
+  --panel:#171310;
+  --panel-2:#1d1811;
+  --hairline:rgba(201,162,75,0.22);
+  --ivory:#f4ecdb;
+  --ivory-dim:#c9bfa9;
+  --gold:#c9a24b;
+  --gold-bright:#f0cd80;
+  --gold-deep:#8a6a2c;
+  --kesar:#e0672b;
+  --kesar-dim:rgba(224,103,43,0.15);
+  --shadow: 0 20px 60px rgba(0,0,0,0.5);
+  --ease: cubic-bezier(.16,.84,.44,1);
+}
+
+/* =========================
+   VIDEOS SECTION
+========================= */
+
+.videos{
+  padding:110px 0;
+  background:var(--ink-2);
+}
+
+.video-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:24px;
+}
+
+.video-card{
+  background:var(--panel);
+  border:1px solid var(--hairline);
+  padding:12px;
+
+  transition:
+    transform .35s var(--ease),
+    border-color .35s var(--ease),
+    box-shadow .35s var(--ease);
+}
+
+.video-card:hover{
+  transform:translateY(-6px);
+  border-color:var(--gold);
+
+  box-shadow:
+    0 18px 40px rgba(0,0,0,.35);
+}
+
+.video-frame{
+  width:100%;
+  aspect-ratio:16 / 9;
+  overflow:hidden;
+  background:#000;
+}
+
+.video-frame iframe{
+  width:100%;
+  height:100%;
+  border:0;
+  display:block;
+}
+
+.video-info{
+  padding:16px 6px 8px;
+}
+
+.video-info h3{
+  font-family:'Cinzel',serif;
+  color:var(--gold-bright);
+  font-size:1rem;
+  font-weight:500;
+}
+
+.video-info p{
+  margin-top:6px;
+  color:var(--ivory-dim);
+  font-size:.82rem;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto;}
+  *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important;}
+}
+body{
+  background:var(--ink);
+  color:var(--ivory);
+  font-family:'Jost',sans-serif;
+  font-weight:300;
+  line-height:1.65;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+.eyebrow{
+  font-family:'Noto Serif Devanagari',serif;
+  color:var(--gold);
+  font-size:1.05rem;
+  letter-spacing:.04em;
+  display:flex;
+  align-items:center;
+  gap:14px;
+  margin-bottom:18px;
+  font-weight:500;
+}
+.eyebrow::before{
+  content:'';
+  width:34px;height:1px;
+  background:linear-gradient(90deg,transparent,var(--gold));
+}
+h1,h2,h3,.disp{font-family:'Cinzel',serif;font-weight:600;letter-spacing:.02em;}
+.serif{font-family:'Cormorant Garamond',serif;}
+::selection{background:var(--gold);color:var(--ink);}
+
+/* focus visibility */
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible{
+  outline:2px solid var(--gold-bright);
+  outline-offset:3px;
+}
+@media (max-width:1000px){
+
+  .video-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+}
+
+@media (max-width:650px){
+
+  .videos{
+    padding:80px 0;
+  }
+
+  .video-grid{
+    grid-template-columns:1fr;
+    gap:20px;
+  }
+
+}
+/* -------- background swar texture -------- */
+.grain{
+  position:fixed; inset:0; pointer-events:none; z-index:1; opacity:.05; mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* -------- nav -------- */
+header{
+  position:fixed; top:0; left:0; right:0; z-index:100;
+  padding:22px 0;
+  transition:padding .4s var(--ease), background .4s var(--ease), border-color .4s var(--ease);
+  border-bottom:1px solid transparent;
+}
+header.scrolled{
+  padding:12px 0;
+  background:rgba(10,9,8,0.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--hairline);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;}
+.brand{display:flex;align-items:center;gap:12px;}
+.brand img{
+  height:55px;
+  width:auto;
+  transition:height .4s var(--ease);
+}
+header.scrolled .brand img{
+  height:45px;
+}
+.brand-text{font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.22em;color:var(--ivory-dim);}
+nav.links{display:flex;gap:38px;align-items:center;}
+nav.links a{
+  font-size:.82rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ivory-dim);
+  position:relative; padding:4px 0; transition:color .3s;
+}
+nav.links a::after{
+  content:''; position:absolute; left:0; bottom:-2px; height:1px; width:0;
+  background:var(--gold); transition:width .35s var(--ease);
+}
+nav.links a:hover, nav.links a.active{color:var(--gold-bright);}
+nav.links a:hover::after, nav.links a.active::after{width:100%;}
+.nav-cta{
+  font-family:'Cinzel',serif; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--ink); background:linear-gradient(135deg,var(--gold-bright),var(--gold));
+  padding:11px 22px; border-radius:2px; box-shadow:0 8px 24px rgba(201,162,75,.25);
+  transition:transform .3s var(--ease), box-shadow .3s var(--ease);
+}
+.nav-cta:hover{transform:translateY(-2px); box-shadow:0 12px 28px rgba(201,162,75,.4);}
+.burger{display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:8px; z-index:120;}
+.burger span{width:24px;height:1px;background:var(--gold-bright);transition:transform .3s var(--ease), opacity .3s var(--ease);}
+.burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger.open span:nth-child(2){opacity:0;}
+.burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+.mobile-panel{
+  position:fixed; inset:0; background:rgba(10,9,8,0.98); z-index:110;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:28px;
+  opacity:0; pointer-events:none; transition:opacity .35s var(--ease);
+}
+.mobile-panel.open{opacity:1; pointer-events:auto;}
+.mobile-panel a{font-family:'Cinzel',serif; font-size:1.3rem; letter-spacing:.1em; color:var(--ivory);}
+
+/* -------- hero -------- */
+.hero{
+  position:relative; min-height:100svh; display:flex; align-items:center;
+  padding:150px 0 90px;
+  background:
+    radial-gradient(ellipse 60% 45% at 78% 18%, rgba(201,162,75,.16), transparent 60%),
+    radial-gradient(ellipse 50% 40% at 10% 85%, rgba(224,103,43,.10), transparent 60%),
+    linear-gradient(180deg,var(--ink) 0%, var(--ink-2) 100%);
+  overflow:hidden;
+}
+.hero::before{
+  content:''; position:absolute; inset:0; z-index:0; opacity:.5;
+  background-image:
+    repeating-linear-gradient(115deg, transparent 0 120px, rgba(201,162,75,.05) 120px 121px);
+}
+.hero-flame{
+  position:absolute; right:6%; top:12%; width:340px; height:340px; z-index:0;
+  background:radial-gradient(circle,rgba(224,103,43,.35),transparent 70%);
+  filter:blur(30px); animation:flick 6s ease-in-out infinite alternate;
+}
+@keyframes flick{0%{opacity:.5;transform:scale(1);}100%{opacity:.9;transform:scale(1.12);}}
+.hero-grid{position:relative; z-index:2; display:grid; grid-template-columns:1.15fr .85fr; gap:60px; align-items:center;}
+.hero-eyebrow{
+  font-family:'Noto Serif Devanagari',serif; color:var(--gold); font-size:1.15rem; margin-bottom:22px;
+  display:flex; align-items:center; gap:12px;
+}
+.hero h1{
+  font-size:clamp(2.6rem, 5.4vw, 4.6rem); line-height:1.05; color:var(--ivory); margin-bottom:22px;
+}
+.hero h1 em{font-style:normal; color:var(--gold-bright);}
+.hero p.lead{
+  font-family:'Cormorant Garamond',serif; font-size:1.4rem; color:var(--ivory-dim);
+  max-width:520px; margin-bottom:36px; font-style:italic;
+}
+.hero-ctas{display:flex; gap:18px; flex-wrap:wrap; margin-bottom:56px;}
+.btn{
+  font-family:'Cinzel',serif; font-size:.75rem; letter-spacing:.14em; text-transform:uppercase;
+  padding:16px 30px; border-radius:2px; display:inline-flex; align-items:center; gap:10px;
+  transition:transform .3s var(--ease), box-shadow .3s var(--ease), background .3s;
+  cursor:pointer; border:1px solid transparent;
+}
+.btn-primary{color:var(--ink); background:linear-gradient(135deg,var(--gold-bright),var(--gold)); box-shadow:0 10px 28px rgba(201,162,75,.28);}
+.btn-primary:hover{transform:translateY(-3px); box-shadow:0 16px 34px rgba(201,162,75,.4);}
+.btn-ghost{color:var(--ivory); border-color:var(--hairline); background:rgba(244,236,219,.02);}
+.btn-ghost:hover{border-color:var(--gold); color:var(--gold-bright); transform:translateY(-3px);}
+
+.stat-row{display:flex; gap:44px; flex-wrap:wrap;}
+.stat{position:relative;}
+.stat .num{font-family:'Cinzel',serif; font-size:2.2rem; color:var(--gold-bright); display:flex; align-items:baseline; gap:4px;}
+.stat .label{font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:var(--ivory-dim); margin-top:4px;}
+.stat .icon{width:16px;height:16px; display:inline-block; vertical-align:middle; opacity:.85;}
+
+.hero-emblem{position:relative; z-index:2; display:flex; justify-content:center;}
+.emblem-ring{
+  position:relative; width:min(360px,80vw); aspect-ratio:1/1; border-radius:50%;
+  border:1px solid var(--hairline);
+  display:flex; align-items:center; justify-content:center;
+  background:radial-gradient(circle at 50% 40%, rgba(201,162,75,.10), transparent 70%);
+}
+.emblem-ring::before{
+  content:''; position:absolute; inset:-26px; border-radius:50%; border:1px solid rgba(201,162,75,.12);
+}
+.emblem-ring::after{
+  content:''; position:absolute; inset:18px; border-radius:50%; border:1px dashed rgba(201,162,75,.18);
+  animation:spin 60s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg);}}
+.emblem-ring img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:50%;
+  filter:drop-shadow(0 20px 40px rgba(0,0,0,.5));
+}
+
+/* -------- swar rail -------- */
+.swar-rail{
+  border-top:1px solid var(--hairline); border-bottom:1px solid var(--hairline);
+  background:var(--panel); position:relative; z-index:2;
+}
+.swar-rail .wrap{display:flex; overflow-x:auto; gap:0; padding:0;}
+.swar-rail a{
+  flex:1 0 auto; text-align:center; padding:16px 18px; font-family:'Cinzel',serif;
+  font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ivory-dim);
+  border-right:1px solid var(--hairline); position:relative; white-space:nowrap;
+  transition:color .3s, background .3s;
+}
+.swar-rail a:last-child{border-right:none;}
+.swar-rail a small{display:block; font-family:'Noto Serif Devanagari',serif; color:var(--gold); font-size:.95rem; letter-spacing:0; margin-bottom:3px;}
+.swar-rail a:hover{color:var(--gold-bright); background:rgba(201,162,75,.05);}
+
+/* -------- sections -------- */
+section{padding:120px 0; position:relative; z-index:2;}
+.section-head{max-width:640px; margin-bottom:64px;}
+.section-head h2{font-size:clamp(2rem,3.6vw,2.9rem); color:var(--ivory);}
+.section-head p{font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--ivory-dim); margin-top:16px;}
+
+.reveal{opacity:0; transform:translateY(28px); transition:opacity .8s var(--ease), transform .8s var(--ease);}
+.reveal.in{opacity:1; transform:translateY(0);}
+
+/* about */
+.about{background:var(--ink-2);}
+.about-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:70px; align-items:center;}
+.about-art{position:relative; aspect-ratio:4/5; border:1px solid var(--hairline); border-radius:2px; overflow:hidden;
+  background:radial-gradient(circle at 30% 20%, rgba(201,162,75,.18), transparent 55%), var(--panel);}
+.about-art svg{position:absolute; inset:0; width:100%; height:100%;}
+.about-art .frame-label{position:absolute; bottom:22px; left:22px; font-family:'Cinzel',serif; font-size:.68rem; letter-spacing:.16em; text-transform:uppercase; color:var(--gold);}
+.about-copy p{margin-bottom:20px; color:var(--ivory-dim); font-size:1.02rem;}
+.about-copy p:first-of-type{color:var(--ivory); font-family:'Cormorant Garamond',serif; font-size:1.35rem; font-style:italic;}
+.about-art img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+}
+.pillars{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:40px;}
+.pillar{border-top:1px solid var(--hairline); padding-top:16px;}
+.pillar .icon{width:26px;height:26px; margin-bottom:12px;}
+.pillar h4{font-family:'Cinzel',serif; font-size:.85rem; letter-spacing:.06em; color:var(--gold-bright); margin-bottom:6px;}
+.pillar p{font-size:.88rem; color:var(--ivory-dim);}
+
+/* timeline */
+.timeline{position:relative; margin-top:20px;}
+.timeline::before{content:''; position:absolute; left:15px; top:6px; bottom:6px; width:1px; background:linear-gradient(var(--gold-deep),var(--hairline));}
+.t-item{position:relative; padding-left:56px; margin-bottom:52px;}
+.t-item:last-child{margin-bottom:0;}
+.t-dot{position:absolute; left:0; top:2px; width:31px; height:31px; border-radius:50%; background:var(--panel-2); border:1px solid var(--gold); display:flex; align-items:center; justify-content:center;}
+.t-dot svg{width:14px;height:14px;}
+.t-year{font-family:'Cinzel',serif; font-size:.7rem; letter-spacing:.14em; color:var(--gold); text-transform:uppercase; margin-bottom:6px;}
+.t-item h3{font-size:1.35rem; color:var(--ivory); margin-bottom:8px;}
+.t-item p{color:var(--ivory-dim); max-width:560px; font-size:.98rem;}
+.t-badge{display:inline-block; margin-top:10px; font-size:.7rem; letter-spacing:.1em; text-transform:uppercase; color:var(--kesar); border:1px solid rgba(224,103,43,.4); padding:5px 12px; border-radius:2px;}
+
+/* press */
+.press{background:var(--ink-2);}
+.press-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:26px;}
+.press-card{border:1px solid var(--hairline); padding:34px; background:var(--panel); position:relative;}
+.press-card .mark{font-family:'Cormorant Garamond',serif; font-size:3rem; color:var(--gold); line-height:1; margin-bottom:10px; display:block;}
+.press-card p{font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--ivory); font-style:italic; margin-bottom:18px;}
+.press-card .who{display:flex; align-items:center; gap:12px;}
+.press-card .who .name{font-family:'Cinzel',serif; font-size:.78rem; letter-spacing:.06em; color:var(--gold-bright);}
+.press-card .who .role{font-size:.78rem; color:var(--ivory-dim);}
+
+/* stats band */
+.stats-band{
+  padding:90px 0; background:linear-gradient(180deg,var(--panel),var(--panel-2));
+  border-top:1px solid var(--hairline); border-bottom:1px solid var(--hairline);
+}
+.stats-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:30px; text-align:center;}
+.stat-block .icon{width:30px;height:30px; margin:0 auto 16px;}
+.stat-block .num{font-family:'Cinzel',serif; font-size:2.6rem; color:var(--gold-bright);}
+.stat-block .label{font-size:.76rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ivory-dim); margin-top:8px;}
+
+/* music / listen */
+.listen-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:20px;}
+.platform{
+  border:1px solid var(--hairline); padding:30px 24px; text-align:center; background:var(--panel);
+  transition:transform .3s var(--ease), border-color .3s, background .3s;
+}
+.platform:hover{transform:translateY(-6px); border-color:var(--gold); background:var(--panel-2);}
+.platform .icon{width:34px;height:34px; margin:0 auto 16px;}
+.platform .pname{font-family:'Cinzel',serif; font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; color:var(--ivory); margin-bottom:6px;}
+.platform .psub{font-size:.78rem; color:var(--ivory-dim);}
+
+.wave-strip{margin-top:60px; border:1px solid var(--hairline); background:var(--panel); padding:40px; display:flex; align-items:center; gap:30px; flex-wrap:wrap;}
+.wave-strip .playbtn{
+  width:58px;height:58px;border-radius:50%; background:linear-gradient(135deg,var(--gold-bright),var(--gold));
+  display:flex; align-items:center; justify-content:center; flex:none; cursor:pointer; border:none;
+  box-shadow:0 8px 22px rgba(201,162,75,.3); transition:transform .3s var(--ease);
+}
+.wave-strip .playbtn:hover{transform:scale(1.08);}
+.wave-strip .playbtn svg{width:20px;height:20px;}
+.wave-bars{display:flex; align-items:center; gap:3px; flex:1; height:40px;}
+.wave-bars span{width:3px; background:var(--gold); opacity:.5; border-radius:2px; animation:bar 1.4s ease-in-out infinite;}
+.wave-strip .track-meta{min-width:200px;}
+.wave-strip .track-meta .tt{font-family:'Cinzel',serif; font-size:.9rem; color:var(--ivory);}
+.wave-strip .track-meta .ts{font-size:.78rem; color:var(--ivory-dim); margin-top:2px;}
+@keyframes bar{0%,100%{transform:scaleY(.3);}50%{transform:scaleY(1);}}
+
+/* gallery */
+.gallery-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+.gcard{position:relative; aspect-ratio:1/1; overflow:hidden; border:1px solid var(--hairline);}
+.gcard svg{width:100%;height:100%;}
+.gcard .gcap{position:absolute; left:0; right:0; bottom:0; padding:18px; background:linear-gradient(0deg,rgba(0,0,0,.75),transparent);
+  font-family:'Cinzel',serif; font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; color:var(--ivory); font-weight:bold;}
+
+/* contact */
+.contact{background:var(--ink-2);}
+.contact-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:70px;}
+.contact-info .item{display:flex; gap:16px; margin-bottom:28px; align-items:flex-start;}
+.contact-info .icon{width:22px;height:22px; flex:none; margin-top:3px;}
+.contact-info h4{font-family:'Cinzel',serif; font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; color:var(--gold-bright); margin-bottom:4px;}
+.contact-info p, .contact-info a{color:var(--ivory-dim); font-size:.95rem;}
+.social-row{display:flex; gap:14px; margin-top:32px;}
+.social-row a{
+  width:46px;height:46px; border:1px solid var(--hairline); border-radius:50%; display:flex; align-items:center; justify-content:center;
+  transition:border-color .3s, transform .3s var(--ease), background .3s;
+}
+.social-row a:hover{border-color:var(--gold); transform:translateY(-4px); background:rgba(201,162,75,.08);}
+.social-row svg{width:18px;height:18px;}
+
+form{display:flex; flex-direction:column; gap:20px;}
+.f-row{display:grid; grid-template-columns:1fr 1fr; gap:20px;}
+.field{position:relative;}
+.field label{display:block; font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; color:var(--ivory-dim); margin-bottom:8px;}
+.field input, .field textarea, .field select{
+  width:100%; background:var(--panel); border:1px solid var(--hairline); color:var(--ivory);
+  padding:14px 16px; font-family:'Jost',sans-serif; font-size:.95rem; border-radius:2px;
+  transition:border-color .3s;
+}
+.field input:focus, .field textarea:focus, .field select:focus{border-color:var(--gold); outline:none;}
+.field textarea{resize:vertical; min-height:120px;}
+.field .err{color:var(--kesar); font-size:.76rem; margin-top:6px; display:none;}
+.field.invalid input, .field.invalid textarea{border-color:var(--kesar);}
+.field.invalid .err{display:block;}
+.submit-row{display:flex; align-items:center; gap:20px; margin-top:6px;}
+.form-msg{font-size:.85rem; color:var(--gold-bright); display:none;}
+.form-msg.show{display:block;}
+
+/* footer */
+footer{padding:70px 0 34px; border-top:1px solid var(--hairline); background:var(--ink);}
+.footer-grid{display:grid; grid-template-columns:1.3fr .7fr .7fr 1fr; gap:40px; margin-bottom:60px;}
+.footer-brand img{height:40px; margin-bottom:16px;}
+.footer-brand p{color:var(--ivory-dim); font-size:.9rem; max-width:280px;}
+.footer-col h5{font-family:'Cinzel',serif; font-size:.74rem; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); margin-bottom:18px;}
+.footer-col a, .footer-col p{display:block; color:var(--ivory-dim); font-size:.88rem; margin-bottom:11px;}
+.footer-col a:hover{color:var(--gold-bright);}
+.footer-bottom{display:flex; justify-content:space-between; align-items:center; padding-top:26px; border-top:1px solid var(--hairline); flex-wrap:wrap; gap:16px;}
+.footer-bottom p{font-size:.8rem; color:var(--ivory-dim);}
+.back-top{
+  width:44px;height:44px;border-radius:50%; border:1px solid var(--hairline); display:flex; align-items:center; justify-content:center;
+  transition:border-color .3s, transform .3s var(--ease); cursor:pointer; background:none;
+}
+.back-top:hover{border-color:var(--gold); transform:translateY(-4px);}
+.back-top svg{width:16px;height:16px;}
+
+/* toast */
+.toast{
+  position:fixed; bottom:28px; right:28px; z-index:200; background:var(--panel-2); border:1px solid var(--gold);
+  padding:16px 22px; display:flex; align-items:center; gap:12px; transform:translateY(30px); opacity:0;
+  transition:transform .4s var(--ease), opacity .4s var(--ease); pointer-events:none; max-width:320px;
+}
+.toast.show{transform:translateY(0); opacity:1;}
+.toast svg{width:20px;height:20px; flex:none; color:var(--gold-bright);}
+.toast p{font-size:.85rem; color:var(--ivory);}
+
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-emblem{order:-1; margin-bottom:20px;}
+  .emblem-ring{width:220px;}
+  .about-grid, .contact-grid{grid-template-columns:1fr; gap:44px;}
+  .press-grid{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:repeat(2,1fr); row-gap:40px;}
+  .listen-grid{grid-template-columns:repeat(2,1fr);}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr; row-gap:40px;}
+  .pillars{grid-template-columns:1fr;}
+}
+@media (max-width:720px){
+  nav.links, .nav-cta{display:none;}
+  .burger{display:flex;}
+  .wrap{padding:0 22px;}
+  section{padding:80px 0;}
+  .f-row{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:1fr 1fr;}
+  .listen-grid{grid-template-columns:1fr 1fr;}
+  .gallery-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .wave-strip{flex-direction:column; align-items:flex-start;}
+  .wave-bars{width:100%;}
+}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+
+<!-- NAV -->
+<header id="siteHeader">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand">
+      <img src="assets/images/logo-nav.png" alt="Swar Chaitanya logo">
+    </a>
+    <nav class="links" id="navLinks">
+      <a href="#about" data-nav>About</a>
+      <a href="#journey" data-nav>Journey</a>
+      <a href="#press" data-nav>Press</a>
+      <a href="#music" data-nav>Music</a>
+      <a href="#videos" data-nav>Videos</a>
+      <a href="#gallery" data-nav>Gallery</a>
+      <a href="#contact" data-nav>Contact</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Book Now</a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-panel" id="mobilePanel">
+  <a href="#about" data-nav>About</a>
+  <a href="#journey" data-nav>Journey</a>
+  <a href="#press" data-nav>Press</a>
+  <a href="#music" data-nav>Music</a>
+  <a href="#gallery" data-nav>Gallery</a>
+  <a href="#contact" data-nav>Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-flame" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-eyebrow"><span>स्वर</span><span style="width:34px;height:1px;background:linear-gradient(90deg,var(--gold),transparent);display:inline-block;"></span><span style="font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ivory-dim);">Indian Idol Season 15 · Top 4 Finalist</span></div>
+      <h1>Chaitanya Devdhe<br><em>the voice of Alandi</em></h1>
+      <p class="lead">Raised on the banks of the Indrayani in the temple town of Alandi, trained in classical tabla and pakhawaj, and carried to the national stage — a voice that moves between devotional abhang and Bollywood playback with equal ease.</p>
+      <div class="hero-ctas">
+        <a href="#music" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M8 5v14l11-7L8 5z" fill="currentColor"/></svg>
+          Listen Now
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z" opacity="0"/><path d="M3 7l9 6 9-6M4 5h16a1 1 0 011 1v12a1 1 0 01-1 1H4a1 1 0 01-1-1V6a1 1 0 011-1z"/></svg>
+          Book for Event
+        </a>
+      </div>
+      <div class="stat-row">
+        <div class="stat">
+          <div class="num"><span class="counter" data-target="327" data-suffix="K+">0</span></div>
+          <div class="label">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+            Instagram
+          </div>
+        </div>
+        <div class="stat">
+          <div class="num"><span class="counter" data-target="900" data-suffix="K+">0</span></div>
+          <div class="label">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 8h2V4h-2a4 4 0 00-4 4v2H9v4h2v6h4v-6h2.5l.5-4H15V8z"/></svg>
+            Facebook
+          </div>
+        </div>
+        <div class="stat">
+          <div class="num"><span class="counter" data-target="126" data-suffix="K+">0</span></div>
+          <div class="label">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M8 15s1.5-1 4-1 4 1 4 1M9 9.5c1-.6 2-.6 3 0M12 9.5c1-.6 2-.6 3 0"/></svg>
+            Spotify Monthly
+          </div>
+        </div>
+      </div>
+    </div>
+   <div class="hero-emblem">
+    <div class="emblem-ring">
+      <img src="assets/images/chaitanya-main.jpeg" alt="Chaitanya Devdhe">
+    </div>
+   </div>
+  </div>
+</section>
+
+<!-- SWAR RAIL -->
+<nav class="swar-rail" aria-label="Section shortcuts">
+  <div class="wrap">
+    <a href="#about"><small>सा</small>About</a>
+    <a href="#journey"><small>रे</small>Journey</a>
+    <a href="#press"><small>ग</small>Press</a>
+    <a href="#music"><small>म</small>Music</a>
+    <a href="#gallery"><small>प</small>Gallery</a>
+    <a href="#contact"><small>नि</small>Contact</a>
+  </div>
+</nav>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+     <div class="about-art reveal">
+         <img src="assets/images/chaitanya-about.jpeg" alt="Chaitanya Devdhe">
+         <div class="frame-label">Indian Idol · Shreya Ghoshal</div>
+    </div>
+    <div class="about-copy reveal">
+      <div class="eyebrow">About</div>
+      <h2 style="font-size:clamp(1.8rem,3vw,2.5rem); margin-bottom:26px;">A devotional childhood, a national stage</h2>
+      <p>Music, for Chaitanya, was never a career choice — it was the air of Alandi itself, the birthplace of Sant Dnyaneshwar.</p>
+      <p>Raised in a Varkari household steeped in kirtan and abhang, Chaitanya began singing bhajans before he could read, and trained formally in tabla and pakhawaj alongside his voice. That grounding in rhythm and devotion still shapes every performance, whether it's a temple courtyard or a television stage watched by millions.</p>
+      <p>He first stepped into the national spotlight as a top-10 contestant on <em>Rising Star Season 2</i>, made his playback debut in the 2019 Marathi film <em>Luckee</em>, and went on to become the first runner-up of <em>Superstar Singer</em>. In 2024, he returned to television as a finalist on <em>Indian Idol Season 15</em>, carrying his devotional roots into Bollywood, folk, and semi-classical repertoire.</p>
+      <div class="pillars">
+        <div class="pillar">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#e0672b" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          <h4>Trained Since Childhood</h4>
+          <p>Vocals, tabla &amp; pakhawaj in the Varkari Sampradaya tradition.</p>
+        </div>
+        <div class="pillar">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#e0672b" stroke-width="1.5"><path d="M4 19V6a2 2 0 012-2h9l5 5v10a2 2 0 01-2 2H6a2 2 0 01-2-2z"/><path d="M9 12h6M9 16h6M9 8h3"/></svg>
+          <h4>National Television</h4>
+          <p>Rising Star, Superstar Singer &amp; Indian Idol Season 15.</p>
+        </div>
+        <div class="pillar">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#e0672b" stroke-width="1.5"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.3L12 15.8 7.1 18l.9-5.3-4-3.9L9.5 8z"/></svg>
+          <h4>Genre-Fluid Artist</h4>
+          <p>Abhang, folk, semi-classical &amp; Bollywood — one voice, many forms.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Journey</div>
+      <h2>From temple courtyards to prime-time television</h2>
+      <p>Every stage has been a step further from Alandi and a step deeper into the music.</p>
+    </div>
+    <div class="timeline">
+      <div class="t-item reveal">
+        <div class="t-dot"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.3L12 15.8 7.1 18l.9-5.3-4-3.9L9.5 8z"/></svg></div>
+        <div class="t-year">Childhood</div>
+        <h3>Bhajans before ABCs</h3>
+        <p>Grew up in a Varkari Sampradaya household in Alandi Devachi, Pune — trained in tabla and pakhawaj alongside classical and devotional vocals.</p>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-dot"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><path d="M4 19V6a2 2 0 012-2h9l5 5v10a2 2 0 01-2 2H6a2 2 0 01-2-2z"/></svg></div>
+        <div class="t-year">Rising Star · Season 2</div>
+        <h3>Top 10, Colors TV</h3>
+        <p>Earned national recognition as a top-10 contestant, one of his earliest major television milestones.</p>
+        <span class="t-badge">Colors TV</span>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-dot"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><path d="M8 5v14l11-7L8 5z"/></svg></div>
+        <div class="t-year">2019</div>
+        <h3>Playback debut — Luckee</h3>
+        <p>Made his playback singing debut in the Marathi film <em>Luckee</em>, composed by Pankajj Padghan.</p>
+        <span class="t-badge">Marathi Cinema</span>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-dot"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><circle cx="12" cy="8" r="5"/><path d="M6 21l1.5-6M18 21l-1.5-6"/></svg></div>
+        <div class="t-year">2019</div>
+        <h3>Superstar Singer — 1st Runner-up</h3>
+        <p>Reached the finale of Sony Entertainment Television's <em>Superstar Singer</em>, finishing as first runner-up.</p>
+        <span class="t-badge">Sony TV</span>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-dot"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><path d="M12 2v20M4 12h16"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <div class="t-year">2024</div>
+        <h3>Indian Idol Season 15 — Top 4</h3>
+        <p>Advanced to the final four of the country's biggest singing reality show, judged by some of India's most celebrated playback singers.</p>
+        <span class="t-badge">Sony TV · National Finalist</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRESS -->
+<section class="press" id="press">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Recognition</div>
+      <h2>Noticed on the biggest stage in the country</h2>
+    </div>
+    <div class="press-grid">
+      <div class="press-card reveal">
+        <span class="mark">"</span>
+        <p>Consistently singled out on the Indian Idol Season 15 panel for the emotional depth and classical grounding behind his voice.</p>
+        <div class="who">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+          <div>
+            <div class="name">Judged by Shreya Ghoshal &amp; Vishal Dadlani</div>
+            <div class="role">Indian Idol Season 15, Sony TV</div>
+          </div>
+        </div>
+      </div>
+      <div class="press-card reveal">
+        <span class="mark">"</span>
+        <p>Framed by the show's hosts as one of the season's most complete vocalists — equally at home in devotional, folk and film repertoire.</p>
+        <div class="who">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.5"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18"/></svg>
+          <div>
+            <div class="name">National Broadcast Coverage</div>
+            <div class="role">Sony Entertainment Television</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAND -->
+<section class="stats-band">
+  <div class="wrap stats-grid">
+    <div class="stat-block reveal">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+      <div class="num"><span class="counter" data-target="327" data-suffix="K+">0</span></div>
+      <div class="label">Instagram Followers</div>
+    </div>
+    <div class="stat-block reveal">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><path d="M15 8h2V4h-2a4 4 0 00-4 4v2H9v4h2v6h4v-6h2.5l.5-4H15V8z"/></svg>
+      <div class="num"><span class="counter" data-target="900" data-suffix="K+">0</span></div>
+      <div class="label">Facebook Followers</div>
+    </div>
+    <div class="stat-block reveal">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M8 15s1.5-1 4-1 4 1 4 1M9 9.5c1-.6 2-.6 3 0M12 9.5c1-.6 2-.6 3 0"/></svg>
+      <div class="num"><span class="counter" data-target="126" data-suffix="K+">0</span></div>
+      <div class="label">Spotify Monthly Listeners</div>
+    </div>
+    <div class="stat-block reveal">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><path d="M12 2v20M4 12h16"/><circle cx="12" cy="12" r="9"/></svg>
+      <div class="num"><span class="counter" data-target="4" data-suffix="th">0</span></div>
+      <div class="label">Indian Idol S15 Finish</div>
+    </div>
+  </div>
+</section>
+
+<!-- MUSIC -->
+<section id="music">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Music</div>
+      <h2>Listen everywhere</h2>
+      <p>Devotional abhangs, Bollywood covers and original folk-fusion — follow along on every major platform.</p>
+    </div>
+    <div class="listen-grid">
+      <a class="platform reveal" href="https://open.spotify.com/search/Chaitanya%20Devadhe" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M7 10c3-1 7-1 10 1M7.5 13c2.5-.8 5.5-.6 8 .8M8 16c2-.6 4.5-.4 6.5.8"/></svg>
+        <div class="pname">Spotify</div>
+        <div class="psub">Stream the catalogue</div>
+      </a>
+      <a class="platform reveal" href="https://www.youtube.com/hashtag/chaitanyadevadhe" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.5"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10.5 9.5l5 2.5-5 2.5v-5z" fill="#c9a24b" stroke="none"/></svg>
+        <div class="pname">YouTube</div>
+        <div class="psub">Watch performances</div>
+      </a>
+      <a class="platform reveal" href="https://music.apple.com/search?term=Chaitanya%20Devadhe" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.5"><path d="M9 18V6l10-2v12"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="16" r="2"/></svg>
+        <div class="pname">Apple Music</div>
+        <div class="psub">Add to your library</div>
+      </a>
+      <a class="platform reveal" href="https://www.jiosaavn.com/search/song/Chaitanya%20Devadhe" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.5"><path d="M4 12a8 8 0 0116 0M7 12a5 5 0 0110 0M12 9v10"/></svg>
+        <div class="pname">JioSaavn</div>
+        <div class="psub">Hindi &amp; Marathi hits</div>
+      </a>
+    </div>
+    <audio id="audioPlayer" src="assets/audio/abhang-medley.mpeg"></audio>
+    <div class="wave-strip reveal">
+      <button class="playbtn" id="playDemo" aria-label="Play preview">
+        <svg viewBox="0 0 24 24" fill="none" id="playIcon"><path d="M8 5v14l11-7L8 5z" fill="#0a0908"/></svg>
+      </button>
+      <div class="wave-bars" id="waveBars"></div>
+      <div class="track-meta">
+        <div class="tt">Featured — Live Abhang Medley</div>
+        <div class="ts">Recorded live · Alandi Wari 2025</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section class="videos" id="videos">
+
+  <div class="wrap">
+
+    <div class="section-head reveal">
+      <div class="eyebrow">
+        <span>स्वर</span>
+        <span class="eyebrow-line"></span>
+        <span class="eyebrow-text">Featured Performances</span>
+      </div>
+
+      <h2>Watch Chaitanya Perform</h2>
+
+      <p>
+        Selected performances, musical moments and featured appearances.
+      </p>
+    </div>
+
+    <div class="video-grid">
+
+      <!-- VIDEO 1 -->
+      <article class="video-card reveal">
+
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/BcqCztFZyqc"
+            title="Chaitanya Devdhe Performance"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <div class="video-info">
+          <h3>Indian Idol Performance</h3>
+          <p>Featured performance by Chaitanya Devdhe.</p>
+        </div>
+
+      </article>
+
+
+      <!-- VIDEO 2 -->
+      <article class="video-card reveal">
+
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/732nq68rSzo"
+            title="Mazya dilacho | chaitanya devdhe"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <div class="video-info">
+          <h3>Mazya Dilacho By Chaitanya Devdhe</h3>
+          <p>Playback song from the Marathi film <em>Luckee</em></p>
+        </div>
+
+      </article>
+
+
+      <!-- VIDEO 3 -->
+      <article class="video-card reveal">
+
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/7vi4regCGF4"
+            title="Chaitanya Devdhe Bajrang Bali Title Song"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <div class="video-info">
+          <h3>Bajrang Bali Title Song By Chaitanya Devdhe</h3>
+          <p>Veer Hanuman – Bajrang Bali Ki Jai · Title Song</p>
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- GALLERY -->
+<section class="about" id="gallery">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Gallery</div>
+      <h2>Moments on stage</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gcard reveal">
+      <img
+        src="assets/images/gallery-1.jpeg"
+        alt="Chaitanya Devdhe performance">
+      <div class="gcap">
+        Best Singer of the Year 2026
+      </div>
+    </div>
+      <div class="gcard reveal">
+
+  <img
+    src="assets/images/gallery-2.jpeg"
+    alt="Chaitanya Devdhe Indian Idol Season 15">
+     <div class="gcap">Indian Idol Season 15</div>
+    </div>
+      <div class="gcard reveal">
+        <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="400" fill="#1d1811"/><rect x="160" y="120" width="80" height="80" rx="8" fill="none" stroke="#c9a24b" opacity=".6"/><path d="M100 300c60-30 140-30 200 0" stroke="#c9a24b" stroke-width="1.2" opacity=".5" fill="none"/></svg>
+        <div class="gcap">Alandi Wari Performance</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-info reveal">
+      <div class="eyebrow">Get in Touch</div>
+      <h2 style="font-size:clamp(1.8rem,3vw,2.5rem); margin-bottom:30px;">Book Chaitanya for your event</h2>
+      <div class="item">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.5"><path d="M3 8l9 6 9-6M4 5h16a1 1 0 011 1v12a1 1 0 01-1 1H4a1 1 0 01-1-1V6a1 1 0 011-1z"/></svg>
+        <div>
+          <h4>Booking Enquiries</h4>
+          <p>Use the form and the team will respond within 48 hours.</p>
+        </div>
+      </div>
+      <div class="item">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.5"><path d="M20 21a8 8 0 00-16 0"/><circle cx="12" cy="8" r="5"/></svg>
+        <div>
+          <h4>Based In</h4>
+          <p>Pune, Maharashtra, India — touring nationwide</p>
+        </div>
+      </div>
+      <div class="item">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <div>
+          <h4>Available For</h4>
+          <p>Concerts, devotional programs, weddings, corporate &amp; television</p>
+        </div>
+      </div>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
+        <a href="#" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><path d="M15 8h2V4h-2a4 4 0 00-4 4v2H9v4h2v6h4v-6h2.5l.5-4H15V8z"/></svg></a>
+        <a href="https://www.youtube.com/hashtag/chaitanyadevadhe" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10.5 9.5l5 2.5-5 2.5v-5z" fill="#c9a24b" stroke="none"/></svg></a>
+        <a href="#" aria-label="Spotify" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M7 10c3-1 7-1 10 1M7.5 13c2.5-.8 5.5-.6 8 .8M8 16c2-.6 4.5-.4 6.5.8"/></svg></a>
+      </div>
+    </div>
+
+    <form id="bookingForm" novalidate>
+      <div class="f-row">
+        <div class="field" data-field="name">
+          <label for="fname">Full Name</label>
+          <input type="text" id="fname" name="name" placeholder="Your name" autocomplete="name">
+          <span class="err">Please enter your name.</span>
+        </div>
+        <div class="field" data-field="email">
+          <label for="femail">Email</label>
+          <input type="email" id="femail" name="email" placeholder="you@example.com" autocomplete="email">
+          <span class="err">Enter a valid email address.</span>
+        </div>
+      </div>
+      <div class="f-row">
+        <div class="field" data-field="phone">
+          <label for="fphone">Phone</label>
+          <input type="tel" id="fphone" name="phone" placeholder="+91 00000 00000" autocomplete="tel">
+          <span class="err">Enter a valid phone number.</span>
+        </div>
+        <div class="field" data-field="type">
+          <label for="ftype">Event Type</label>
+          <select id="ftype" name="type">
+            <option value="">Select event type</option>
+            <option>Wedding</option>
+            <option>Corporate Event</option>
+            <option>Devotional Program</option>
+            <option>Concert / Festival</option>
+            <option>Television / Media</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+      <div class="field" data-field="message">
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" name="message" placeholder="Tell us about your event — date, city, and venue"></textarea>
+        <span class="err">Tell us a little about your event.</span>
+      </div>
+      <div class="submit-row">
+        <button type="submit" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          Send Enquiry
+        </button>
+        <span class="form-msg" id="formMsg">Thank you — your enquiry has been prepared. Your email app will open to send it.</span>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/images/logo-nav.png" alt="Swar Chaitanya">
+        <p>Swar Chaitanya — the official home of singer Chaitanya Devdhe. Devotional roots, national stage.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Explore</h5>
+        <a href="#about">About</a>
+        <a href="#journey">Journey</a>
+        <a href="#press">Press</a>
+      </div>
+      <div class="footer-col">
+        <h5>More</h5>
+        <a href="#music">Music</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h5>Follow</h5>
+        <a href="#">Instagram · 327K+</a>
+        <a href="#">Facebook · 900K+</a>
+        <a href="https://www.youtube.com/hashtag/chaitanyadevadhe">YouTube</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Swar Chaitanya · Chaitanya Devdhe. All rights reserved.</p>
+      <button class="back-top" id="backTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#c9a24b" stroke-width="1.8"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </button>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+  <p id="toastMsg">Enquiry ready to send.</p>
+</div>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* header scroll state */
+const header = document.getElementById('siteHeader');
+window.addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', window.scrollY > 40);
+}, {passive:true});
+
+/* mobile nav */
+const burger = document.getElementById('burger');
+const panel = document.getElementById('mobilePanel');
+burger.addEventListener('click', () => {
+  const open = panel.classList.toggle('open');
+  burger.classList.toggle('open', open);
+  burger.setAttribute('aria-expanded', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+document.querySelectorAll('#mobilePanel a').forEach(a => a.addEventListener('click', () => {
+  panel.classList.remove('open'); burger.classList.remove('open'); document.body.style.overflow = '';
+}));
+
+/* active nav link on scroll */
+const sections = [
+  'about',
+  'journey',
+  'press',
+  'music',
+  'videos',
+  'gallery',
+  'contact'
+].map(id => document.getElementById(id));
+const navLinks = document.querySelectorAll('a[data-nav]');
+const spy = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + entry.target.id));
+    }
+  });
+}, {rootMargin: '-45% 0px -45% 0px'});
+sections.forEach(s => s && spy.observe(s));
+
+/* reveal on scroll */
+const revealEls = document.querySelectorAll('.reveal');
+const revealObs = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) { entry.target.classList.add('in'); revealObs.unobserve(entry.target); }
+  });
+}, {threshold:0.15});
+revealEls.forEach(el => revealObs.observe(el));
+
+/* count-up stats */
+function animateCount(el){
+  const target = parseInt(el.getAttribute('data-target'), 10);
+  const suffix = el.getAttribute('data-suffix') || '';
+  const dur = 1600;
+  const start = performance.now();
+  function tick(now){
+    const p = Math.min(1, (now - start) / dur);
+    const eased = 1 - Math.pow(1 - p, 3);
+    el.textContent = Math.round(eased * target) + suffix;
+    if (p < 1) requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+const counters = document.querySelectorAll('.counter');
+const countObs = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) { animateCount(entry.target); countObs.unobserve(entry.target); }
+  });
+}, {threshold:0.5});
+counters.forEach(c => countObs.observe(c));
+
+/* wave bars generation */
+const waveBars = document.getElementById('waveBars');
+for (let i=0;i<48;i++){
+  const s = document.createElement('span');
+  const h = 8 + Math.round(Math.random()*32);
+  s.style.height = h + 'px';
+  s.style.animationDelay = (Math.random()*1.2) + 's';
+  waveBars.appendChild(s);
+}
+const audioPlayer = document.getElementById('audioPlayer');
+const playDemo = document.getElementById('playDemo');
+const playIcon = document.getElementById('playIcon');
+
+let playing = false;
+
+playDemo.addEventListener('click', function () {
+
+  if (audioPlayer.paused) {
+    audioPlayer.play();
+    playing = true;
+  } else {
+    audioPlayer.pause();
+    playing = false;
+  }
+
+  playIcon.innerHTML = playing
+    ? '<rect x="6" y="5" width="4" height="14" fill="#0a0908"/><rect x="14" y="5" width="4" height="14" fill="#0a0908"/>'
+    : '<path d="M8 5v14l11-7L8 5z" fill="#0a0908"/>';
+
+  waveBars.querySelectorAll('span').forEach(s => {
+    s.style.animationPlayState = playing ? 'running' : 'paused';
+  });
+});
+
+audioPlayer.addEventListener('ended', function () {
+  playing = false;
+
+  playIcon.innerHTML =
+    '<path d="M8 5v14l11-7L8 5z" fill="#0a0908"/>';
+
+  waveBars.querySelectorAll('span').forEach(s => {
+    s.style.animationPlayState = 'paused';
+  });
+});
+
+/* back to top */
+document.getElementById('backTop').addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+/* contact form validation + mailto submit */
+const form = document.getElementById('bookingForm');
+const toast = document.getElementById('toast');
+const formMsg = document.getElementById('formMsg');
+
+function setFieldError(name, invalid){
+  const field = form.querySelector('[data-field="'+name+'"]');
+  if (field) field.classList.toggle('invalid', invalid);
+}
+
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+  const name = form.name.value.trim();
+  const email = form.email.value.trim();
+  const phone = form.phone.value.trim();
+  const message = form.message.value.trim();
+  const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  const phoneOk = phone === '' || /^[0-9+\-\s()]{7,16}$/.test(phone);
+
+  let valid = true;
+  if (!name) { setFieldError('name', true); valid = false; } else setFieldError('name', false);
+  if (!emailOk) { setFieldError('email', true); valid = false; } else setFieldError('email', false);
+  if (!phoneOk) { setFieldError('phone', true); valid = false; } else setFieldError('phone', false);
+  if (!message) { setFieldError('message', true); valid = false; } else setFieldError('message', false);
+
+  if (!valid) return;
+
+  const subject = encodeURIComponent('Booking Enquiry — ' + name + (form.type.value ? ' (' + form.type.value + ')' : ''));
+  const body = encodeURIComponent(
+    'Name: ' + name + '\n' +
+    'Email: ' + email + '\n' +
+    'Phone: ' + (phone || '—') + '\n' +
+    'Event Type: ' + (form.type.value || '—') + '\n\n' +
+    'Message:\n' + message
+  );
+  window.location.href = 'mailto:booking@swarchaitanya.com?subject=' + subject + '&body=' + body;
+
+  formMsg.classList.add('show');
+  toast.classList.add('show');
+  document.getElementById('toastMsg').textContent = 'Your enquiry is ready — check your email app.';
+  setTimeout(() => toast.classList.remove('show'), 4500);
+  form.reset();
+});
+
+/* live-clear field errors */
+['name','email','phone','message'].forEach(n => {
+  const el = form[n];
+  if (el) el.addEventListener('input', () => setFieldError(n, false));
+});
+</script>
+</body>
+</html>
